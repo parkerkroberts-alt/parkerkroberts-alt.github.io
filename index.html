@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Parker Roberts — graphic designer and visual communicator."
+    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231d1725'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Georgia' font-size='42' fill='%23f3eff7'%3EP%3C/text%3E%3C/svg%3E" />
+    <title>Parker Roberts — Graphic Designer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav-wrap">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span>Parker</span>
+        <span>Roberts</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Independent Graphic Designer</p>
+        <h1 id="hero-title">Designing clarity<br />from complexity.</h1>
+        <div class="hero-bottom">
+          <p>
+            Visual communication grounded in research,
+            <br />structure, and editorial thinking.
+          </p>
+          <a class="circle-link" href="#work" aria-label="View selected work">
+            <span>View work</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="work" id="work" aria-labelledby="work-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="work-heading">01—03</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project project-large">
+            <button class="project-image project-image-one" type="button" aria-label="Open project one">
+              <span class="project-number">01</span>
+              <span class="mockup editorial-mockup" aria-hidden="true">
+                <span class="mockup-spine"></span>
+                <span class="mockup-title">FIELD<br />NOTES</span>
+                <span class="mockup-copy">VISUAL<br />RESEARCH</span>
+              </span>
+              <span class="project-hover">View project ↗</span>
+            </button>
+            <div class="project-meta">
+              <div>
+                <h3>Editorial System</h3>
+                <p>Publication design · 2026</p>
+              </div>
+              <span>01</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <button class="project-image project-image-two" type="button" aria-label="Open project two">
+              <span class="project-number">02</span>
+              <span class="poster-stack" aria-hidden="true">
+                <span class="poster poster-back"></span>
+                <span class="poster poster-front">
+                  <b>FORM</b>
+                  <i>03</i>
+                </span>
+              </span>
+              <span class="project-hover">View project ↗</span>
+            </button>
+            <div class="project-meta">
+              <div>
+                <h3>Poster Series</h3>
+                <p>Campaign · 2025</p>
+              </div>
+              <span>02</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <button class="project-image project-image-three" type="button" aria-label="Open project three">
+              <span class="project-number">03</span>
+              <span class="identity-mark" aria-hidden="true">
+                <span>P</span><span>R</span>
+              </span>
+              <span class="project-hover">View project ↗</span>
+            </button>
+            <div class="project-meta">
+              <div>
+                <h3>Identity Study</h3>
+                <p>Brand identity · 2025</p>
+              </div>
+              <span>03</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-heading">
+        <p class="eyebrow">About</p>
+        <div class="about-grid">
+          <h2 id="about-heading">
+            Where visual communication meets careful inquiry.
+          </h2>
+          <div class="about-copy">
+            <p>
+              I’m a designer working somewhere between visual communication and research —
+              most days that means either building out editorial layouts or digging into
+              psychological case studies, and I’ve found the two feeding each other more
+              than you’d expect.
+            </p>
+            <p>
+              Research forces me to think carefully about structure and argument, and that
+              shows up directly in how I lay out a page. My goal is always the same: take
+              something dense or complicated and make it clear without dumbing it down.
+            </p>
+          </div>
+        </div>
+        <div class="skills" aria-label="Capabilities">
+          <span>Art Direction</span>
+          <span>Editorial Design</span>
+          <span>Identity</span>
+          <span>Typography</span>
+          <span>Research</span>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-heading">
+        <p class="eyebrow">Get in touch</p>
+        <div class="contact-grid">
+          <h2 id="contact-heading">Let’s make<br />something clear.</h2>
+          <form id="contact-form">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="3" required></textarea>
+            </label>
+            <button class="submit-button" type="submit">
+              <span>Send inquiry</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Parker Roberts</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
