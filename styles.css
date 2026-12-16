@@ -532,6 +532,180 @@ footer p {
   margin: 0;
 }
 
+.about-page {
+  padding-top: 1px;
+}
+
+.about-intro {
+  min-height: 640px;
+  padding: 190px 3vw 58px;
+  background:
+    radial-gradient(circle at 78% 24%, rgba(178, 135, 215, 0.38), transparent 18%),
+    var(--paper);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.about-intro h1 {
+  max-width: 1050px;
+  margin: 30px 0 70px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(70px, 11vw, 160px);
+  font-weight: 400;
+  line-height: 0.82;
+  letter-spacing: -0.075em;
+}
+
+.about-intro-bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(17px, 1.5vw, 22px);
+  line-height: 1.35;
+}
+
+.about-intro-bottom p {
+  max-width: 530px;
+  margin: 0;
+}
+
+.about-page-section {
+  padding: 100px 3vw;
+}
+
+.skills-section {
+  background: #dfd4e8;
+}
+
+.about-section-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 20px;
+  margin-bottom: 10px;
+}
+
+.about-section-heading h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(46px, 6vw, 86px);
+  font-weight: 400;
+  line-height: 0.8;
+  letter-spacing: -0.06em;
+}
+
+.skill-item {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  border-bottom: 1px solid var(--line);
+  padding: 27px 0;
+}
+
+.skill-number,
+.software-card > span {
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.skill-item h3,
+.software-card h3 {
+  margin: 0 0 10px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(24px, 3vw, 40px);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+}
+
+.skill-item p,
+.software-card p {
+  max-width: 710px;
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(16px, 1.45vw, 21px);
+  line-height: 1.45;
+}
+
+.software-section {
+  background: var(--paper);
+}
+
+.software-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.software-card {
+  min-height: 255px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+  background: var(--blue);
+}
+
+.software-card h3 {
+  margin-top: auto;
+  font-size: clamp(25px, 3vw, 42px);
+}
+
+.software-card p {
+  max-width: 350px;
+  font-size: clamp(16px, 1.25vw, 19px);
+}
+
+.how-i-work {
+  padding: 100px 3vw 38px;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.how-i-work-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8vw;
+  margin: 36px 0 90px;
+}
+
+.how-i-work-grid h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(54px, 8vw, 118px);
+  font-weight: 400;
+  line-height: 0.82;
+  letter-spacing: -0.07em;
+}
+
+.how-i-work-grid p {
+  align-self: end;
+  max-width: 580px;
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(19px, 2vw, 30px);
+  line-height: 1.4;
+}
+
+.about-contact-link {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid rgba(243, 239, 247, 0.35);
+  padding: 20px 0 4px;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.about-contact-link:hover {
+  color: var(--yellow);
+}
+
 @media (max-width: 760px) {
   .nav-wrap {
     padding: 20px;
@@ -548,6 +722,48 @@ footer p {
 
   .hero h1 {
     font-size: clamp(58px, 18vw, 90px);
+  }
+
+  .about-intro {
+    min-height: 620px;
+    padding: 150px 20px 36px;
+  }
+
+  .about-intro h1 {
+    margin: 26px 0 52px;
+    font-size: clamp(58px, 17vw, 90px);
+  }
+
+  .about-intro-bottom,
+  .skill-item,
+  .how-i-work-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-page-section,
+  .how-i-work {
+    padding: 72px 20px;
+  }
+
+  .about-section-heading {
+    gap: 18px;
+  }
+
+  .skill-item {
+    gap: 12px;
+  }
+
+  .software-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .software-card {
+    min-height: 210px;
+  }
+
+  .how-i-work-grid {
+    gap: 34px;
+    margin: 30px 0 60px;
   }
 
   .hero-bottom p br {
