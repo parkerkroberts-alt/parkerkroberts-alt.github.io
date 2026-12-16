@@ -451,8 +451,13 @@ a {
   letter-spacing: -0.07em;
 }
 
-#contact-form {
+.contact-actions {
   align-self: end;
+}
+
+.schedule-button {
+  margin: 0 0 24px;
+  text-decoration: none;
 }
 
 #contact-form label {

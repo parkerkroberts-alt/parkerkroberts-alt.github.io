@@ -139,25 +139,36 @@
         <p class="eyebrow">Get in touch</p>
         <div class="contact-grid">
           <h2 id="contact-heading">Let’s make<br />something clear.</h2>
-          <form id="contact-form">
-            <label>
-              <span>Name</span>
-              <input type="text" name="name" autocomplete="name" required />
-            </label>
-            <label>
-              <span>Email</span>
-              <input type="email" name="email" autocomplete="email" required />
-            </label>
-            <label>
-              <span>Message</span>
-              <textarea name="message" rows="3" required></textarea>
-            </label>
-            <button class="submit-button" type="submit">
-              <span>Send inquiry</span>
+          <div class="contact-actions">
+            <a
+              class="submit-button schedule-button"
+              href="https://calendar.google.com/calendar/u/0/r?pli=1"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Schedule a meeting</span>
               <span aria-hidden="true">↗</span>
-            </button>
-            <p class="form-status" role="status" aria-live="polite"></p>
-          </form>
+            </a>
+            <form id="contact-form">
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" autocomplete="name" required />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" autocomplete="email" required />
+              </label>
+              <label>
+                <span>Message</span>
+                <textarea name="message" rows="3" required></textarea>
+              </label>
+              <button class="submit-button" type="submit">
+                <span>Send inquiry</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
         </div>
       </section>
     </main>
