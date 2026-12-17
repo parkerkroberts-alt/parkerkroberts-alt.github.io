@@ -1,6 +1,7 @@
 :root {
   --ink: #1d1725;
   --paper: #f3eff7;
+  --surface: #dfd4e8;
   --yellow: #c7a8e8;
   --blue: #d7c3ec;
   --orange: #8052a8;
@@ -143,7 +144,7 @@ a {
 }
 
 .work {
-  background: #dfd4e8;
+  background: var(--surface);
 }
 
 .section-heading {
@@ -532,6 +533,162 @@ footer p {
   margin: 0;
 }
 
+.accessibility-widget {
+  position: fixed;
+  z-index: 30;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.accessibility-trigger {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid var(--paper);
+  border-radius: 30px;
+  padding: 13px 17px;
+  background: var(--ink);
+  color: var(--paper);
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.22);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.accessibility-trigger:hover {
+  background: var(--orange);
+}
+
+.accessibility-trigger span:first-child {
+  font-size: 19px;
+}
+
+.accessibility-panel {
+  width: min(330px, calc(100vw - 32px));
+  max-height: min(75vh, 550px);
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.25);
+}
+
+.accessibility-panel[hidden] {
+  display: none;
+}
+
+.accessibility-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.accessibility-panel-heading h2 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.accessibility-close {
+  border: 0;
+  padding: 4px 8px;
+  background: transparent;
+  color: inherit;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.accessibility-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 0;
+  padding: 12px 0;
+}
+
+.accessibility-options legend {
+  padding: 0 8px 0 0;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.accessibility-options label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 7px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.accessibility-options label:has(input:checked) {
+  border-color: var(--orange);
+  outline: 1px solid var(--orange);
+}
+
+.accessibility-options input {
+  accent-color: var(--orange);
+}
+
+.accessibility-reset {
+  border: 0;
+  border-top: 1px solid var(--line);
+  padding: 12px 0 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+body[data-font="serif"] :is(p, h1, h2, h3, a, button, label, input, textarea, span) {
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+
+body[data-font="sans"] :is(p, h1, h2, h3, a, button, label, input, textarea, span) {
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+
+body[data-font="dyslexia"] :is(p, h1, h2, h3, a, button, label, input, textarea, span, li) {
+  font-family: "OpenDyslexic", "Comic Sans MS", "Trebuchet MS", Arial, sans-serif !important;
+  letter-spacing: 0.035em !important;
+  word-spacing: 0.12em;
+}
+
+body[data-font="dyslexia"] :is(p, li) {
+  line-height: 1.65;
+}
+
+html[data-theme="dark"] {
+  --ink: #f3eff7;
+  --paper: #201b27;
+  --surface: #342a40;
+  --yellow: #c7a8e8;
+  --blue: #493958;
+  --orange: #a77bc9;
+  --line: rgba(243, 239, 247, 0.32);
+  color-scheme: dark;
+}
+
+:is(a, button, input, textarea):focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
+}
+
 .about-page {
   padding-top: 1px;
 }
@@ -578,7 +735,7 @@ footer p {
 }
 
 .skills-section {
-  background: #dfd4e8;
+  background: var(--surface);
 }
 
 .about-section-heading {
@@ -713,6 +870,15 @@ footer p {
 
   .nav-wrap nav {
     gap: 14px;
+  }
+
+  .accessibility-widget {
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .accessibility-panel {
+    padding: 15px;
   }
 
   .hero {

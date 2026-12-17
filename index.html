@@ -24,6 +24,42 @@
       </nav>
     </header>
 
+    <div class="accessibility-widget">
+      <button
+        class="accessibility-trigger"
+        id="accessibility-trigger"
+        type="button"
+        aria-expanded="false"
+        aria-controls="accessibility-panel"
+      >
+        <span aria-hidden="true">◉</span>
+        <span>Accessibility</span>
+      </button>
+      <section
+        class="accessibility-panel"
+        id="accessibility-panel"
+        aria-labelledby="accessibility-title"
+        hidden
+      >
+        <div class="accessibility-panel-heading">
+          <h2 id="accessibility-title">Reading preferences</h2>
+          <button class="accessibility-close" type="button" aria-label="Close accessibility options">×</button>
+        </div>
+        <fieldset class="accessibility-options">
+          <legend>Color theme</legend>
+          <label><input type="radio" name="theme" value="light" /> Light</label>
+          <label><input type="radio" name="theme" value="dark" /> Dark</label>
+        </fieldset>
+        <fieldset class="accessibility-options">
+          <legend>Font style</legend>
+          <label><input type="radio" name="font" value="sans" /> Sans serif</label>
+          <label><input type="radio" name="font" value="serif" /> Serif</label>
+          <label><input type="radio" name="font" value="dyslexia" /> Dyslexia-friendly</label>
+        </fieldset>
+        <button class="accessibility-reset" type="button">Reset preferences</button>
+      </section>
+    </div>
+
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
         <p class="eyebrow">Independent Graphic Designer</p>
