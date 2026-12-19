@@ -39,6 +39,7 @@ a {
   align-items: flex-start;
   justify-content: space-between;
   padding: 28px 3vw;
+  background-color: #fff;
 }
 
 .brand {
@@ -80,7 +81,7 @@ a {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 110px 3vw 40px;
+  padding: 150px 3vw 40px;
   background:
     radial-gradient(circle at 78% 22%, rgba(178, 135, 215, 0.38), transparent 16%),
     var(--paper);
