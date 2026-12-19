@@ -33,15 +33,19 @@ a {
 .nav-wrap {
   position: fixed;
   z-index: 10;
-  top: 0;
-  left: 0;
-  width: 100%;
+  top: 16px;
+  left: 50%;
+  width: min(94vw, 720px);
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
-  padding: 28px 3vw;
+  padding: 8px 18px;
   background-color: #fff;
-  border-bottom: 1px solid rgba(29, 23, 37, 0.1);
+  border: 1px solid #1d1725;
+  border-radius: 999px;
+  box-shadow: 0 8px 22px rgba(29, 23, 37, 0.12);
+  color: #1d1725;
+  transform: translateX(-50%);
 }
 
 .brand {
@@ -87,9 +91,14 @@ a {
   flex-direction: column;
   justify-content: center;
   padding: 150px 3vw 40px;
-  background:
+  background-color: var(--paper);
+  background-image:
     radial-gradient(circle at 78% 22%, rgba(178, 135, 215, 0.38), transparent 16%),
-    var(--paper);
+    url("leopard-print.svg");
+  background-size: auto, 700px 583px;
+  background-repeat: no-repeat, repeat;
+  background-position: center;
+  background-blend-mode: normal, multiply;
 }
 
 .eyebrow {
@@ -212,7 +221,12 @@ a {
 }
 
 .project-image-three {
-  background: var(--blue);
+  background-color: var(--blue);
+  background-image: url("leopard-print.svg");
+  background-size: 700px 583px;
+  background-repeat: repeat;
+  background-position: center;
+  background-blend-mode: multiply;
 }
 
 .project-number {
@@ -708,9 +722,14 @@ html[data-theme="dark"] {
 .about-intro {
   min-height: 640px;
   padding: 190px 3vw 58px;
-  background:
+  background-color: var(--paper);
+  background-image:
     radial-gradient(circle at 78% 24%, rgba(178, 135, 215, 0.38), transparent 18%),
-    var(--paper);
+    url("leopard-print.svg");
+  background-size: auto, 700px 583px;
+  background-repeat: no-repeat, repeat;
+  background-position: center;
+  background-blend-mode: normal, multiply;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -881,7 +900,9 @@ html[data-theme="dark"] {
   }
 
   .nav-wrap {
-    padding: 20px;
+    top: 12px;
+    width: calc(100% - 24px);
+    padding: 6px 12px;
   }
 
   .brand {
