@@ -14,6 +14,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 118px;
 }
 
 body {
@@ -30,7 +31,7 @@ a {
 }
 
 .nav-wrap {
-  position: absolute;
+  position: fixed;
   z-index: 10;
   top: 0;
   left: 0;
@@ -40,6 +41,7 @@ a {
   justify-content: space-between;
   padding: 28px 3vw;
   background-color: #fff;
+  border-bottom: 1px solid rgba(29, 23, 37, 0.1);
 }
 
 .brand {
@@ -874,6 +876,10 @@ html[data-theme="dark"] {
 }
 
 @media (max-width: 760px) {
+  html {
+    scroll-padding-top: 84px;
+  }
+
   .nav-wrap {
     padding: 20px;
   }
