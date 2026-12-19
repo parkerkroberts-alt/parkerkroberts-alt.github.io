@@ -433,6 +433,7 @@ a {
 .about-copy {
   align-self: end;
   max-width: 520px;
+  text-align: center;
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(17px, 1.35vw, 22px);
   line-height: 1.45;
